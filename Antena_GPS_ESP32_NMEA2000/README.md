@@ -46,9 +46,11 @@ quando RMC e GGA indicam fix e a data foi recebida.
 
 ## Bibliotecas e instalação
 
-Veja [`libraries/README.md`](libraries/README.md) para dependências e instalação.
-Abra `Antena_GPS_ESP32_NMEA2000.ino` no Arduino IDE, selecione uma placa ESP32
-WROOM compatível e ajuste `GPS_BAUD` se o seu receptor usar outra velocidade.
+As dependências NMEA2000, NMEA2000_esp32 e NMEA0183 estão incluídas na pasta
+[`libraries`](../libraries/README.md), junto com instruções para disponibilizá-las
+ao Arduino IDE. Também instale o pacote **esp32 by Espressif Systems** pelo Board
+Manager. Abra `Antena_GPS_ESP32_NMEA2000.ino`, selecione uma placa ESP32 WROOM
+compatível e ajuste `GPS_BAUD` se o receptor usar outra velocidade.
 
 O sketch foi preparado para protótipo. Os códigos de fabricante/produto são
 placeholders; não anuncie o dispositivo como certificado NMEA 2000 sem cumprir

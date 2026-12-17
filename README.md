@@ -37,8 +37,9 @@ corretamente; o SN65HVD230 simples não fornece isolamento para instalação a b
 ### Preparar e gravar
 
 1. No Arduino IDE, instale o pacote de placas **esp32 by Espressif Systems**.
-2. Instale **NMEA2000**, **NMEA2000_esp32** e **NMEA0183**; os links estão em
-   [`libraries/README.md`](Antena_GPS_ESP32_NMEA2000/libraries/README.md).
+2. As bibliotecas **NMEA2000**, **NMEA2000_esp32** e **NMEA0183** já estão
+   incluídas na pasta [`libraries`](libraries/README.md). Siga o guia para
+   disponibilizá-las ao Arduino IDE.
 3. Abra `Antena_GPS_ESP32_NMEA2000/Antena_GPS_ESP32_NMEA2000.ino`.
 4. Selecione **ESP32 Dev Module** (ou a DOIT DevKit V1 equivalente) e a porta USB.
 5. Confirme `GPS_BAUD` no sketch. A configuração inicial é 4800 baud; altere se o
